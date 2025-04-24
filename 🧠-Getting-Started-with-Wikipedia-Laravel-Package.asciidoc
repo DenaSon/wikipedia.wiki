@@ -1,0 +1,59 @@
+## 🧠Laravel Wikipedia Package – Access Articles, Infobox, Images & More
+
+Welcome to the official **Wiki documentation** of the `denason/wikipedia` package — a powerful, developer-friendly Laravel package that unlocks structured and unstructured data from **Wikipedia** and **Wikidata**, directly inside your Laravel projects.
+
+Whether you're building smart search engines, educational platforms, or data-rich dashboards, this package helps you tap into the world’s most comprehensive open knowledge graph with **zero hassle**.
+
+---
+
+### 🚀 What You Can Do with This Package
+
+- Fetch article **summaries**, **HTML**, and **plain text**.
+- Access **infoboxes**, **categories**, and **images**.
+- Enable **smart search** with auto-suggestions and fallback results.
+- Retrieve **Wikidata descriptions** for people, places, and concepts.
+- Support for multiple languages (English, Persian, etc).
+- Built with Laravel best practices: Service Container, Facade, Helper, and Interface support.
+
+---
+
+### 📦 Package Philosophy
+
+> _"Knowledge should be accessible, structured, and programmable."_  
+> This package brings you clean, elegant methods to interact with Wikipedia, with a focus on **developer experience**, **customizability**, and **clean code**.
+
+---
+
+### 📚 Wiki Sections
+
+We recommend exploring the following sections to get the most out of this package:
+
+- **Installation & Configuration**  
+  Learn how to install the package and set up language defaults.
+
+- **Usage Examples**  
+  Practical code snippets for common use-cases (summary, search, infobox, images).
+
+- **Advanced Methods**  
+  Unlock the power of `extract()`, `getInfo()`, and multilingual setups.
+
+- **Smart Search Explained**  
+  How the `smart()` engine works behind the scenes and when to use it.
+
+- **Customization Guide**  
+  Customize endpoints, timeouts, response formats, and more.
+
+- **Contributing & Extending**  
+  Guidelines for contributing to the package or extending it for your own needs.
+
+---
+
+### 💡 Pro Tip
+
+You can even build your own custom API or admin tool using this package as the knowledge layer — perfect for educational startups, news portals, or AI-based summarizers.
+
+---
+
+> Start here, explore the docs, and connect Laravel with the power of global knowledge.
+
+---
