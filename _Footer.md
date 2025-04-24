@@ -1,25 +1,42 @@
-# 📚 Welcome to the Wikipedia Laravel Package Wiki
+---
 
-This Laravel package provides easy and powerful access to Wikipedia & Wikidata content through a clean, developer-friendly interface. Whether you're building content-rich applications, educational platforms, or semantic search tools — this package has you covered.
+## 📜 License
+
+This project is licensed under the Custom License - see the [LICENSE](./LICENSE) file for details.
 
 ---
 
-## 🚀 Quick Links
+## 👨‍💻 Author
 
-- [Installation & Setup](./Installation)
-- [Basic Usage](./Usage)
-- [Advanced Features](./Advanced-Features)
-- [Working with Multiple Languages](./Languages)
-- [Smart Search & Suggestions](./Smart-Search)
-- [API Reference](./API-Reference)
-- [FAQ](./FAQ)
+Developed and maintained by **[Mohammad Asadi]**.
+
+For any issues, feature requests, or contributions, feel free to open an issue or submit a pull request!
 
 ---
 
-## 🛠️ Project Status
+## 🌐 Links
 
-🔧 Actively maintained – Suggestions and contributions are welcome!
+- [Packagist](https://packagist.org/packages/denason/wikipedia)
+- [GitHub Repository](https://github.com/denason/wikipedia)
+- [Documentation](https://github.com/denason/wikipedia/wiki)
+- [API Documentation](https://www.mediawiki.org/wiki/API:Main_page)
 
 ---
 
-Enjoy the power of Wikipedia in your Laravel app ✨
+## 🤝 Contributing
+
+We welcome contributions! Please check out our [CONTRIBUTING.md](./CONTRIBUTING.md) for guidelines.
+
+---
+
+## 📢 Stay Updated
+
+- Follow us on [Twitter](https://twitter.com/yourusername) for updates and news.
+- Subscribe to our newsletter to get the latest updates and tips.
+
+---
+
+## 🔄 Versioning
+
+Current Version: `1.x.x`  
+Changelog: [CHANGELOG.md](./CHANGELOG.md)
